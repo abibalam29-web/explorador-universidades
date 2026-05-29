@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>explorador de universidades</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    text-align: center;
+}
+
+h1 {
+    background: #7b1e3a; 
+    color: white;
+    padding: 20px;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 10px;
+}
+
+.tipo{
+font-size:14px;
+color:#555;
+margin-bottom:8px;
+}
+
+button {
+    background: #1e3c72;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 80%;
+}
+
+button:hover {
+    background: #2a5298;
+}
+
+.mapa{
+width:90%;
+height:200px;
+border:0;
+border-radius:10px;
+margin-bottom:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>EXPLORADOR DE UNIVERSIDADES</h1>
+
+<div class="contenedor">
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\unam logo.png">
+<h3>Universidad Nacional Autónoma de México</h3>
+<p class="tipo">Universidad Pública</p>
+<button onclick="window.open('https://www.unam.mx')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=UNAM&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\unam.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\politecnica logo.png">
+<h3>Instituto Politécnico Nacional</h3>
+<p class="tipo">Universidad Pública</p>
+<button onclick="window.open('https://www.ipn.mx')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=Instituto%20Politecnico%20Nacional&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\politecnico.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\tec logo.png">
+<h3>Tecnológico de Monterrey</h3>
+<p class="tipo">Universidad Privada</p>
+<button onclick="window.open('https://tec.mx')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=Tecnologico%20de%20Monterrey&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\tec monterrey.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\uam logo.png">
+<h3>Universidad Autónoma Metropolitana</h3>
+<p class="tipo">Universidad Pública</p>
+<button onclick="window.open('https://www.uam.mx')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=Universidad%20Autonoma%20Metropolitana&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\autonoma metropolitana.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\harvard logo.png">
+<h3>Harvard University</h3>
+<p class="tipo">Universidad Privada</p>
+<button onclick="window.open('https://www.harvard.edu')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=Harvard%20University&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\harvard.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\mit logo.png">
+<h3>Massachusetts Institute of Technology</h3>
+<p class="tipo">Universidad Privada</p>
+<button onclick="window.open('https://www.mit.edu')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=MIT&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\masachuset.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\stanford logo.png">
+<h3>Stanford University</h3>
+<p class="tipo">Universidad Privada</p>
+<button onclick="window.open('https://www.stanford.edu')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=Stanford%20University&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\stanford.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\oxford logo.png">
+<h3>University of Oxford</h3>
+<p class="tipo">Universidad Pública</p>
+<button onclick="window.open('https://www.ox.ac.uk')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=University%20of%20Oxford&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\oxford.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\cambridge logo.png">
+<h3>University of Cambridge</h3>
+<p class="tipo">Universidad Pública</p>
+<button onclick="window.open('https://www.cam.ac.uk')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=University%20of%20Cambridge&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\cambrige.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\california logo.png">
+<h3>University of California, Berkeley</h3>
+<p class="tipo">Universidad Pública</p>
+<button onclick="window.open('https://www.berkeley.edu')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=UC%20Berkeley&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\california.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\columbia logo.png">
+<h3>Columbia University</h3>
+<p class="tipo">Universidad Privada</p>
+<button onclick="window.open('https://www.columbia.edu')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=Columbia%20University&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\columbia.png">
+</div>
+
+<div class="card">
+<img src="C:\Users\lupita\Desktop\univ fts\chicago logo.png">
+<h3>University of Chicago</h3>
+<p class="tipo">Universidad Privada</p>
+<button onclick="window.open('https://www.uchicago.edu')">Visitar</button>
+<iframe class="mapa" src="https://maps.google.com/maps?q=University%20of%20Chicago&t=&z=15&output=embed"></iframe>
+<h4>Captura de maps</h4>
+<img src="C:\Users\lupita\Desktop\univ fts\chicago.png">
+</div>
+
+</div>
+
+<br>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScZAkQjMEJfs27-XKoWNzXIFWPehTGufBexSbVoOvLQiSlHdw/viewform?usp=header" target="_blank">
+<button>Responder encuesta</button>
+</a>
+
+</body>
+</html>
